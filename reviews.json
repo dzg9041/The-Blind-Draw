@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "brand": "Mark Twain",
+    "name": "The Press",
+    "score": 78,
+    "date": "2026-12-03",
+    "notes": [
+      "Spice",
+      "Pepper",
+      "Leather",
+      "Wood"
+    ],
+    "review": "Smooth draw and good burn; heavy, robust profile.",
+    "verdict": "Quality cigar, but too heavy for my palate.",
+    "breakdown": null,
+    "method": "Early journal",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 2,
+    "brand": "Nica Libre × Oliva",
+    "name": "Maduro",
+    "score": 81,
+    "date": "2026-12-05",
+    "notes": [
+      "Pepper",
+      "Leather",
+      "Chocolate",
+      "Coffee"
+    ],
+    "review": "Even burn and draw; initially harsh, dry and narrow box-pressed mouthfeel. Revised score: 81. Initial score 62; revised final score 81.",
+    "verdict": null,
+    "breakdown": null,
+    "method": "Early journal",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 3,
+    "brand": "Hoyo de Monterrey",
+    "name": "Excalibur",
+    "score": 86,
+    "date": "2026-12-05",
+    "notes": [
+      "Cream",
+      "Mild pepper"
+    ],
+    "review": "Smooth, luxurious feel; one relight, late canoe and somewhat hard draw. Earlier score 87; final score 86.",
+    "verdict": null,
+    "breakdown": null,
+    "method": "Early journal",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 4,
+    "brand": "CAO",
+    "name": "Brazilia",
+    "score": 91,
+    "date": "2026-12-05",
+    "notes": [
+      "Leather",
+      "Toasted almond",
+      "Pepper"
+    ],
+    "review": "Substantial, very smooth smoke with a crisp finish and resilient wrapper. Recorded score was preliminary.",
+    "verdict": "Would buy a case.",
+    "breakdown": null,
+    "method": "Early journal",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 5,
+    "brand": "Ave Maria",
+    "name": "Immaculata",
+    "score": 72,
+    "date": "2026-12-06",
+    "notes": [
+      "Cream",
+      "Butter",
+      "Light spice"
+    ],
+    "review": "Mild and smooth but not rich; wrapper flavor and aftertaste were not enjoyable.",
+    "verdict": "Only at $5–$7.",
+    "breakdown": null,
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 6,
+    "brand": "Gurkha",
+    "name": "Widow Maker",
+    "score": 92,
+    "date": "2026-12-06",
+    "notes": [
+      "Coffee",
+      "Mocha",
+      "Earth",
+      "Cream",
+      "Pepper"
+    ],
+    "review": "Perfect draw, tight ash and intact wrapper; wavy burn, spice returned at the finish.",
+    "verdict": "Would buy a box and recommend.",
+    "breakdown": [
+      15,
+      22,
+      23,
+      32
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": [
+      "Slight pepper and mocha.",
+      "Earth, coffee and cream; pepper diminishes.",
+      "Spice returns, slightly harsher."
+    ],
+    "postReveal": null
+  },
+  {
+    "id": 7,
+    "brand": "Punch",
+    "name": "Gran Puro",
+    "score": 85,
+    "date": "2026-12-08",
+    "notes": [
+      "Oak",
+      "Earth",
+      "Pepper"
+    ],
+    "review": "Phenomenal draw, even burn, cohesive ash, no relights; possible vanilla/caramel.",
+    "verdict": "Would smoke again and recommend; not a box.",
+    "breakdown": [
+      14,
+      25,
+      24,
+      22
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 8,
+    "brand": "Toraño",
+    "name": "1916 Cameroon",
+    "score": 71,
+    "date": "2026-12-09",
+    "notes": [
+      "Pepper",
+      "Leather",
+      "Earth"
+    ],
+    "review": "Restricted draw, wavy burn and cracking wrapper; possible clove and oak.",
+    "verdict": "Conditional repurchase.",
+    "breakdown": [
+      10,
+      19,
+      18,
+      24
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 9,
+    "brand": "Macanudo",
+    "name": "Café (likely)",
+    "score": 89,
+    "date": "2026-12-09",
+    "notes": [
+      "Honey",
+      "Mocha",
+      "Custard",
+      "Roasted walnut",
+      "Cinnamon",
+      "Clove"
+    ],
+    "review": "Excellent draw, uneven burn. Identity/vitola not fully confirmed.",
+    "verdict": "Would buy a box, recommend and revisit.",
+    "breakdown": [
+      14,
+      21,
+      25,
+      29
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 10,
+    "brand": "Man O’ War",
+    "name": "Ruination 10th Anniversary",
+    "score": 64,
+    "date": "2026-12-10",
+    "notes": [
+      "Pepper",
+      "Leather",
+      "Earth"
+    ],
+    "review": "Firm box press, restricted draw, even burn and cohesive ash; possible hickory. Presentation outweighed experience.",
+    "verdict": null,
+    "breakdown": [
+      10,
+      15,
+      15,
+      24
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": null,
+    "postReveal": null
+  },
+  {
+    "id": 11,
+    "brand": "CAO",
+    "name": "Flathead V660 Carb",
+    "score": 91,
+    "date": "2026-12-11",
+    "notes": [
+      "Espresso",
+      "Clove",
+      "Oak",
+      "Earth",
+      "Roasted notes"
+    ],
+    "review": "Excellent lit draw, cohesive ash in four sections, and a smooth middle. Espresso and clove intensify at the finish.",
+    "verdict": null,
+    "breakdown": [
+      13,
+      24,
+      21,
+      33
+    ],
+    "method": "Blind assessment",
+    "vitola": "6 × 60",
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": [
+      "Pepper and clove, mineral earth, oak, subtle espresso; possible hazelnut.",
+      "Smooth and mellow without losing flavor.",
+      "Espresso and clove intensify; less pepper, roasted wood and earth, leathery wrapper."
+    ],
+    "postReveal": "Dark chocolate recognized after the published-note reveal."
+  }
+]

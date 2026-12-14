@@ -15,5 +15,5 @@
 <p class="muted no-print">Nothing you type is sent or saved by the site. Print or save a copy before closing this page.</p>
 </form><footer>theblinddraw.com · Independent journal for adults. Tobacco use carries serious health risks.</footer></main>
 <script>
-const f=document.querySelector('#card'), points=[...f.querySelectorAll('.points')], out=document.querySelector('#sum');function calc(){out.textContent=points.every(x=>x.value!==''&&x.validity.valid)?points.reduce((n,x)=>n+x.valueAsNumber,0)+' / 100':'___ / 100'}f.addEventListener('input',calc);f.addEventListener('reset',()=>queueMicrotask(calc));f.addEventListener('submit',e=>e.preventDefault());document.querySelector('#print').addEventListener('click',()=>window.print());
+const f=document.querySelector('#card'), points=[...f.querySelectorAll('.points')], out=document.querySelector('#sum');function calc(){out.textContent=points.every(x=>x.value!==''&&x.validity.valid)?points.reduce((n,x)=>n+x.valueAsNumber,0)+' / 100':'___ / 100'}f.addEventListener('input',calc);f.addEventListener('reset',()=>{out.textContent='___ / 100'});f.addEventListener('submit',e=>e.preventDefault());document.querySelector('#print').addEventListener('click',()=>window.print());
 </script></body></html>

@@ -286,5 +286,41 @@
       "Espresso and clove intensify; less pepper, roasted wood and earth, leathery wrapper."
     ],
     "postReveal": "Dark chocolate recognized after the published-note reveal."
+  },
+  {
+    "id": 12,
+    "brand": "Nica Libre",
+    "name": "Connecticut",
+    "score": 83,
+    "date": "2026-12-15",
+    "notes": [
+      "Pepper",
+      "Clove",
+      "Mineral",
+      "Oak",
+      "Roasted nuts",
+      "Toast",
+      "Earth",
+      "Cream"
+    ],
+    "review": "Smooth and well constructed, with an excellent cold draw, cohesive ash and a remarkably even burn early on. The burn grew uneven late, but the wrapper held together. The nicotine was noticeable early and strong by the finish. I enjoyed the second half much more than the pepper-heavy opening.",
+    "verdict": null,
+    "breakdown": [
+      14,
+      22,
+      18,
+      29
+    ],
+    "method": "Blind assessment",
+    "vitola": null,
+    "price": null,
+    "value": null,
+    "professionalScore": null,
+    "progression": [
+      "Pronounced pepper and clove with mineral notes, oak, roasted nuts, toast and a little cream.",
+      "Black pepper eased up, leaving earth, mineral notes, cream, roasted nuts and a hint of possible caramel.",
+      "Spice returned alongside cream, toast and more nuttiness, possibly almond."
+    ],
+    "postReveal": null
   }
 ]
